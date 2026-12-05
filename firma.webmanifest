@@ -4,7 +4,7 @@
   "lang": "es-AR",
   "short_name": "Firmas",
   "start_url": "./firma.html",
-  "scope": "./",
+  "scope": "./firma",
   "display": "fullscreen",
   "orientation": "landscape",
   "background_color": "#ffffff",
